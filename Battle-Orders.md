@@ -1,0 +1,3 @@
+During the battle orders round, players can nominate issue attack orders to their own regions. For each attack order, the player must specify a neighbouring region and how many troops they will commit from that region to the attack. There are no limits on how many attacks a player may order (either globally or from a given region), but a region must be left with at least one troop.
+
+A region may be attacked by multiple neighbours and by multiple players. The rules for this are given on the [[Combat Resolution]] round page.
