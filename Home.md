@@ -8,9 +8,10 @@ There are currently no clients. I'd like to write a basic web client that'll wor
 
 Each round can be broken up into several phases:
 
-* Reinforcements
-* Battle Orders
-* Combat Resolution
-* Redeployment
+* [[Reinforcements]]
+* [[Battle Orders]]
+* [[Combat Resolution]]
+* [[Redeployment]]
+* [[Victory Conditions]]
 
 All players complete a phase, after which the next phase can start (e.g. everyone reinforces, then everyone issues battle orders, etc)
