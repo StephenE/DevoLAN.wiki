@@ -19,8 +19,10 @@ It gives you back a token which you can then pass back in calls to other APIs in
 High level management of a game. 
 
 * Starting a game
+* (Stretch) Configuring the options
 * Asking to join
 * Granting permission to join
+* Marking self as ready for the next round
 
 # /api/World
 
@@ -38,11 +40,15 @@ A region is always owned by a player. The methods here allow you to query & inte
 * Get owner details
 * Deploy reinforcements
 * Order attack
+* Get planned attacks
+* Cancel attack
 * Redeploy troops
 
 # /api/Nation
 
 Each player runs a nation, so anything that applies to the entire player will go in here. 
 
-* Cards
-* Missions
+* Get Available Reinforcements
+* Get Cards
+* Use Cards
+* Get Mission
