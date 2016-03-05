@@ -24,6 +24,22 @@ High level management of a game.
 * Granting permission to join
 * Marking self as ready for the next round
 
+## GET /api/Game/Sessions
+
+Returns an array of all existing sessions (See ISession)
+
+## POST /api/Game/StartNewGame
+
+Requires no arguments, creates a new session owned by the authenticated user. Returns an ISession with the Guid of the new session
+
+## POST /api/Game/JoinGame?sessionId=guid-as-string
+
+Adds the authenticated user to the specified session. Returns a 404 error if the session doesn't exist. If the user is already in the session, nothing happens.
+
+## GET /api/Game/Players?sessionId=guid-as-string
+
+Returns a list of IPlayer present in the specified session. Returns a 404 error if the session doesn't exist.
+
 # /api/World
 
 Information feeds about the game world and what's happened in a specified round
