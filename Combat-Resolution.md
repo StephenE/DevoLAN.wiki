@@ -27,4 +27,4 @@ Follow the basic rules exactly
 
 # Spoils of war
 
-Follows the rules for border clashes if there are only two sides involved. Otherwise, follows the rules for Mass Invasions, but all players are treated as attacking players when deciding how many dice they have and on a draw, all sides lose a troop.
+Follows the rules for border clashes if there are only two sides involved. Otherwise, follows the rules for Mass Invasions, but all players are treated as attacking players when deciding how many dice they have and on a draw, neither sides lose a troop (otherwise, we would end up with no one left to take the region!).
